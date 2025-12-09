@@ -1,0 +1,274 @@
+/* About.css */
+
+/* Root Colors */
+:root {
+  --primary: #4f46e5;       /* Indigo */
+  --primary-light: #6366f1;
+  --secondary: #10b981;     /* Emerald */
+  --accent: #fbbf24;        /* Amber */
+  --bg-light: #f9fafb;      /* Light Gray */
+  --text-dark: #1f2937;     /* Dark Text */
+  --white: #ffffff;
+  --card-shadow: rgba(0,0,0,0.08);
+}
+
+/* General Reset */
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--bg-light);
+  color: var(--text-dark);
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+/* Hero Section */
+.about-hero {
+  background: linear-gradient(135deg, #4f46e5 0%, #6366f1 100%);
+  color: var(--white);
+  text-align: center;
+  padding: 100px 20px;
+  border-radius: 12px;
+  margin-bottom: 50px;
+}
+
+.about-hero h1 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+.about-hero p {
+  font-size: 1.2rem;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* Section Headers */
+.section-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.section-header h2 {
+  font-size: 2rem;
+  color: var(--primary);
+  margin-bottom: 10px;
+}
+
+.divider {
+  width: 60px;
+  height: 4px;
+  background: var(--secondary);
+  margin: 0 auto;
+  border-radius: 2px;
+}
+
+/* Mission Section */
+.mission-content {
+  text-align: center;
+  font-size: 1.05rem;
+  max-width: 800px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+
+/* History Section */
+.history-section {
+  background: var(--white);
+  padding: 60px 20px;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px var(--card-shadow);
+  margin-bottom: 50px;
+}
+
+.history-content {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.history-text {
+  flex: 1 1 400px;
+}
+
+.history-text p {
+  line-height: 1.7;
+  margin-bottom: 15px;
+}
+
+.history-image {
+  flex: 1 1 200px;
+  text-align: center;
+}
+
+.image-placeholder {
+  background: var(--primary-light);
+  color: var(--white);
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+  font-size: 3rem;
+}
+
+.history-icon {
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+/* Stats Section */
+.stats-section {
+  margin-bottom: 60px;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 30px;
+  text-align: center;
+}
+
+.stat-card {
+  background: var(--white);
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px var(--card-shadow);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+}
+
+.stat-icon {
+  font-size: 2.5rem;
+  color: var(--secondary);
+  margin-bottom: 10px;
+}
+
+.stat-number {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.stat-label {
+  color: #6b7280;
+}
+
+/* Team Section */
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+.team-card {
+  background: var(--white);
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 8px 25px var(--card-shadow);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.team-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+}
+
+.team-image .image-placeholder {
+  width: 120px;
+  height: 120px;
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+.team-card h3 {
+  color: var(--primary);
+  margin-bottom: 5px;
+}
+
+.position {
+  font-size: 0.95rem;
+  color: var(--secondary);
+  margin-bottom: 10px;
+}
+
+.bio {
+  font-size: 0.9rem;
+  color: #6b7280;
+  line-height: 1.5;
+}
+
+/* CTA Section */
+.cta-section {
+  background: linear-gradient(135deg, #4f46e5 0%, #6366f1 100%);
+  color: var(--white);
+  text-align: center;
+  padding: 60px 20px;
+  border-radius: 12px;
+}
+
+.cta-section h2 {
+  font-size: 2.2rem;
+  margin-bottom: 15px;
+}
+
+.cta-section p {
+  font-size: 1.1rem;
+  margin-bottom: 25px;
+}
+
+.cta-buttons {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* Buttons overrides for CTA */
+.cta-section .btn-primary {
+  background: var(--secondary);
+}
+
+.cta-section .btn-primary:hover {
+  background: var(--secondary-light);
+}
+
+.cta-section .btn-outline {
+  color: var(--white);
+  border-color: var(--white);
+}
+
+.cta-section .btn-outline:hover {
+  background: var(--white);
+  color: var(--primary);
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .history-content {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 576px) {
+  .cta-buttons {
+    flex-direction: column;
+  }
+}

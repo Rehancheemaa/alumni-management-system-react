@@ -1,0 +1,357 @@
+/* Root Colors and Global Styles */
+:root {
+  --primary-color: #6a11cb;
+  --secondary-color: #2575fc;
+  --gradient: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+  --bg-light: #f9f9fb;
+  --text-dark: #222;
+  --text-light: #666;
+  --border-color: #e5e7eb;
+  --success-color: #10b981;
+}
+
+body {
+  background-color: var(--bg-light);
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ===================== HERO SECTION ===================== */
+.donation-hero {
+  background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+  color: #fff;
+  text-align: center;
+  padding: 5rem 2rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.donation-hero::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at top left, rgba(255,255,255,0.15), transparent);
+}
+
+.donation-hero h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.donation-hero p {
+  font-size: 1.2rem;
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* ===================== CONTAINER ===================== */
+.container {
+  max-width: 1300px;
+  margin: 4rem auto;
+  padding: 0 1.5rem;
+}
+.ccontainer {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+    background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+
+}
+.donation-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+
+/* ===================== DONATION FORM ===================== */
+.donation-card {
+  flex: 2;
+  background: #ffffff7f;
+  padding: 2.5rem;
+  border-radius: 20px;
+  box-shadow: 0 8px 24px rgba(255, 255, 255, 0.08);
+  transition: all 0.3s ease;
+}
+
+.donation-card:hover {
+  transform: translateY(-3px);
+}
+
+.donation-card h2 {
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  color: var(--text-dark);
+}
+
+/* ===================== AMOUNT BUTTONS ===================== */
+.amount-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+}
+
+.amount-option {
+  flex: 1 1 120px;
+  background: #f3f4f6;
+  border: 2px solid transparent;
+  border-radius: 12px;
+  padding: 1rem;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 600;
+  color: var(--text-dark);
+  gap: 10px;
+}
+
+.amount-option:hover {
+  background: #eef2ff;
+  border-color: var(--primary-color);
+}
+
+.amount-option.active {
+  background: var(--gradient);
+  color: #fff;
+  border-color: transparent;
+  transform: scale(1.05);
+}
+
+.amount-option .amount .tier {
+  display: block;
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.9);
+  
+}
+
+/* ===================== INPUT ===================== */
+.input-with-icon {
+  position: relative;
+  margin-top: 0.5rem;
+}
+
+.input-with-icon .input-icon {
+  position: absolute;
+  top: 50%;
+  left: 12px;
+  transform: translateY(-50%);
+  color: var(--text-light);
+}
+
+.input-with-icon input {
+  width: 100%;
+  padding: 0.75rem 1rem 0.75rem 2.2rem;
+  border-radius: 10px;
+  border: 1px solid var(--border-color);
+  font-size: 1rem;
+  outline: none;
+  transition: all 0.3s;
+}
+
+.input-with-icon input:focus {
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 3px rgba(106,17,203,0.15);
+}
+
+/* ===================== PAYMENT METHODS ===================== */
+.payment-methods {
+  display: flex;
+  gap: 1rem;
+  margin: 1rem 0;
+}
+
+.payment-method {
+  flex: 1;
+  background: #f3f4f6;
+  border-radius: 10px;
+  padding: 0.8rem;
+  border: 2px solid transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.payment-method:hover {
+  border-color: var(--primary-color);
+  background: #eef2ff;
+}
+
+.payment-method.active {
+  background: var(--gradient);
+  color: #fff;
+}
+
+/* ===================== CHECKBOX ===================== */
+.checkbox-container {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.95rem;
+  color: var(--text-dark);
+}
+
+.checkbox-container input {
+  transform: scale(1.2);
+  cursor: pointer;
+}
+
+/* ===================== BUTTONS ===================== */
+.btn {
+  display: inline-block;
+  padding: 0.9rem 1.5rem;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-primary {
+  background: var(--gradient);
+  color: #fff;
+  border: none;
+}
+
+.btn-primary:hover {
+  opacity: 0.9;
+  transform: translateY(-2px);
+}
+
+.btn-outline {
+  border: 2px solid var(--primary-color);
+  color: var(--primary-color);
+  background: transparent;
+}
+
+.btn-outline:hover {
+  background: var(--gradient);
+  color: #fff;
+}
+
+/* ===================== SIDEBAR ===================== */
+.donation-sidebar {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.impact-card {
+  background: #00000030;
+  border-radius: 20px;
+  padding: 2rem;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.06);
+}
+
+.impact-item {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.2rem;
+}
+
+.impact-icon {
+  font-size: 1.8rem;
+  color: var(--primary-color);
+  background: #eef2ff;
+  border-radius: 50%;
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.impact-text h4 {
+  font-weight: 600;
+  color: var(--text-dark);
+}
+
+/* ===================== OTHER WAYS ===================== */
+.other-ways {
+  text-align: center;
+  margin-top: 4rem;
+}
+
+.other-ways h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 2rem;
+  color: var(--text-dark);
+}
+
+.giving-options {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+.giving-option {
+  background: #fff;
+  border-radius: 20px;
+  padding: 2rem;
+  width: 320px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.06);
+  transition: transform 0.3s ease;
+}
+
+.giving-option:hover {
+  transform: translateY(-5px);
+}
+
+/* ===================== SUCCESS PAGE ===================== */
+.donation-success {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 90vh;
+  background: var(--bg-light);
+}
+
+.success-container {
+  text-align: center;
+  background: #fff;
+  padding: 3rem;
+  border-radius: 20px;
+  box-shadow: 0 6px 24px rgba(0,0,0,0.08);
+  max-width: 600px;
+}
+
+.success-icon {
+  font-size: 3rem;
+  color: var(--success-color);
+  background: rgba(16,185,129,0.1);
+  border-radius: 50%;
+  width: 80px;
+  height: 80px;
+  margin: 0 auto 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ===================== RESPONSIVE ===================== */
+@media (max-width: 992px) {
+  .donation-container {
+    flex-direction: column;
+  }
+
+  .donation-sidebar {
+    order: -1;
+  }
+
+  .amount-option {
+    flex: 1 1 45%;
+  }
+}
+
+@media (max-width: 600px) {
+  .donation-hero h1 {
+    font-size: 2.2rem;
+  }
+  .donation-hero p {
+    font-size: 1rem;
+  }
+}

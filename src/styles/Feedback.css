@@ -1,0 +1,222 @@
+/* ============================
+   Feedback Page - Professional Style
+   ============================ */
+
+.feedback-container {
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem 5rem;
+  font-family: "Poppins", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #1a1a1a;
+}
+
+/* ---------- Header Section ---------- */
+.feedback-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.feedback-header h1 {
+  font-size: 2.4rem;
+  font-weight: 700;
+  color: #1e3a8a;
+  background: linear-gradient(90deg, #2563eb, #06b6d4);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 1rem;
+  letter-spacing: 0.5px;
+}
+
+.feedback-header p {
+  font-size: 1.1rem;
+  color: #555;
+  max-width: 650px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+
+/* ---------- Form Section ---------- */
+.feedback-form {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 3rem 2.5rem;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.06);
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease;
+}
+
+.feedback-form:hover {
+  transform: translateY(-4px);
+}
+
+.form-group {
+  margin-bottom: 1.8rem;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 0.6rem;
+  font-weight: 600;
+  color: #1e293b;
+  font-size: 1rem;
+  letter-spacing: 0.3px;
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group textarea {
+  width: 100%;
+  padding: 0.9rem 1rem;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-family: inherit;
+  background: #f9fafb;
+  transition: all 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.2);
+  background: #fff;
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 130px;
+}
+
+/* ---------- Rating Stars ---------- */
+.rating-stars {
+  display: flex;
+  gap: 0.6rem;
+  margin-top: 0.6rem;
+  justify-content: flex-start;
+}
+
+.star {
+  cursor: pointer;
+  color: #e5e7eb;
+  transition: transform 0.2s ease, color 0.3s ease;
+}
+
+.star:hover,
+.star.active {
+  color: #facc15;
+  transform: scale(1.2);
+}
+
+/* ---------- Submit Button ---------- */
+.submit-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.8rem;
+  background: linear-gradient(90deg, #2563eb, #06b6d4);
+  color: #fff;
+  border: none;
+  padding: 1rem 2.4rem;
+  border-radius: 50px;
+  font-size: 1.05rem;
+  font-weight: 600;
+  cursor: pointer;
+  width: 100%;
+  max-width: 270px;
+  margin: 1.5rem auto 0;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 14px rgba(37, 99, 235, 0.25);
+}
+
+.submit-btn:hover {
+  opacity: 0.9;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 18px rgba(37, 99, 235, 0.3);
+}
+
+.submit-icon {
+  font-size: 1.2rem;
+}
+
+/* ---------- Success Message ---------- */
+.submission-success {
+  text-align: center;
+  padding: 4rem 2rem;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.06);
+}
+
+.success-icon {
+  color: #22c55e;
+  font-size: 4rem;
+  margin-bottom: 1.5rem;
+  animation: bounce 1.5s ease infinite;
+}
+
+.submission-success h2 {
+  color: #1e3a8a;
+  margin-bottom: 1rem;
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.submission-success p {
+  color: #555;
+  font-size: 1.1rem;
+  max-width: 500px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+
+/* ---------- Animations ---------- */
+@keyframes bounce {
+  0%, 20%, 50%, 80%, 100% {
+    transform: translateY(0);
+  }
+  40% {
+    transform: translateY(-14px);
+  }
+  60% {
+    transform: translateY(-7px);
+  }
+}
+
+/* ---------- Responsive Design ---------- */
+@media (max-width: 768px) {
+  .feedback-container {
+    padding: 2rem 1rem 4rem;
+  }
+
+  .feedback-header h1 {
+    font-size: 2rem;
+  }
+
+  .feedback-form {
+    padding: 2rem 1.5rem;
+  }
+
+  .submit-btn {
+    width: 100%;
+    max-width: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .feedback-header h1 {
+    font-size: 1.7rem;
+  }
+
+  .feedback-header p {
+    font-size: 1rem;
+  }
+
+  .submission-success h2 {
+    font-size: 1.6rem;
+  }
+
+  .success-icon {
+    font-size: 3.2rem;
+  }
+}
